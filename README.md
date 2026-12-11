@@ -25,6 +25,8 @@
 ```
 ### Output:
 
+<img width="306" height="536" alt="Screenshot 2026-12-11 091153" src="https://github.com/user-attachments/assets/dcecf8b7-a93a-4573-879b-cb9d8492cfba" />
+
 ### Visualization:
 ```python
 # Create a list to store counts of visitors in each age group
@@ -45,5 +47,6 @@ plt.show()
 ```
 ### Output:
 
+<img width="618" height="435" alt="Screenshot 2026-12-11 091216" src="https://github.com/user-attachments/assets/03e99f51-e141-4989-98ad-16a24f7d8adc" />
 
 ### Result:
