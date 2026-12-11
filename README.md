@@ -50,3 +50,4 @@ plt.show()
 <img width="618" height="435" alt="Screenshot 2026-12-11 091216" src="https://github.com/user-attachments/assets/03e99f51-e141-4989-98ad-16a24f7d8adc" />
 
 ### Result:
+Thus, the Cluster and Visitor Segmentation for Navigation patterns in Python implemented successfully.
